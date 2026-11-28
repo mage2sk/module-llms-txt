@@ -6,6 +6,8 @@ The audience for these files is LLM crawlers and AI assistants such as ChatGPT, 
 
 Product page: [kishansavaliya.com/magento-2-llms-txt.html](https://kishansavaliya.com/magento-2-llms-txt.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Serves `/llms.txt`, `/llms-full.txt` and `/llms.json` per store view through URL rewrites installed by data patches.
@@ -243,7 +245,7 @@ The following remain after removal and can be deleted manually if wanted: the cu
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-llms-txt.html](https://kishansavaliya.com/magento-2-llms-txt.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-llms-txt/issues)
 
