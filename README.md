@@ -35,8 +35,8 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 
 | Platform | Versions |
 |---|---|
-| Magento Open Source | 2.4.4 to 2.4.8 |
-| Adobe Commerce | 2.4.4 to 2.4.8 |
+| Magento Open Source | 2.4.4 to 2.4.9 |
+| Adobe Commerce | 2.4.4 to 2.4.9 |
 | PHP | 8.1, 8.2, 8.3, 8.4 |
 | Themes | Hyva, Luma (output is served by a controller and does not depend on the theme) |
 
@@ -44,7 +44,7 @@ Composer constraints on Magento packages: `magento/framework ^103.0`, `magento/m
 
 ## Requirements
 
-- Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
+- Magento Open Source or Adobe Commerce 2.4.4 to 2.4.9
 - PHP `~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0`
 - `mage2kishan/module-core` `^1.0` (installed automatically by Composer; provides the shared "Panth Extensions" configuration tab)
 - Magento modules loaded before this one (from `etc/module.xml`): Panth_Core, Magento_Catalog, Magento_Cms, Magento_UrlRewrite, Magento_Cron, Magento_Sales
