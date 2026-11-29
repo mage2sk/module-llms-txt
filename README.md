@@ -37,7 +37,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.9 |
 | Adobe Commerce | 2.4.4 to 2.4.9 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 | Themes | Hyva, Luma (output is served by a controller and does not depend on the theme) |
 
 Composer constraints on Magento packages: `magento/framework ^103.0`, `magento/module-store ^101.1`, `magento/module-catalog ^104.0`, `magento/module-cms ^104.0`, `magento/module-url-rewrite ^102.0`, `magento/module-config ^101.2`.
@@ -45,7 +45,7 @@ Composer constraints on Magento packages: `magento/framework ^103.0`, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.9
-- PHP `~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0`
+- PHP `~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0`
 - `mage2kishan/module-core` `^1.0` (installed automatically by Composer; provides the shared "Panth Extensions" configuration tab)
 - Magento modules loaded before this one (from `etc/module.xml`): Panth_Core, Magento_Catalog, Magento_Cms, Magento_UrlRewrite, Magento_Cron, Magento_Sales
 - Optional: Panth_Testimonials, Panth_Faq and Panth_DynamicForms. When installed and enabled, their public pages can be included in the output; when absent or disabled, the related settings have no effect.
