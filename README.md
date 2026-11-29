@@ -245,7 +245,7 @@ The following remain after removal and can be deleted manually if wanted: the cu
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-llms-txt.html](https://kishansavaliya.com/magento-2-llms-txt.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-llms-txt/issues)
 
